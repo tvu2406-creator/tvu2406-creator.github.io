@@ -1,2 +1,2 @@
-# tvu2406-creator.github.io
-My personal website
+# tvu2406-creator.github
+Learning github is fun.
