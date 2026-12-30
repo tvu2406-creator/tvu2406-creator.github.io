@@ -1,0 +1,1508 @@
+<!DOCTYPE html PUBLIC "-//WAPFORUM//DTD XHTML Mobile 1.2//EN" "http://www.openmobilealliance.org/tech/DTD/xhtml-mobile12.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="vi">
+
+<head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <title>Tiếng Cọp kêu Hung Dữ mp3</title>
+    <meta name="viewport" content="width=320; initial-scale=1.0; maximum-scale=1.0; user-scalable=0;" />
+    <script type="text/javascript">
+        <!--
+        CFMOBI_IS_PAGE = false;CFMOBI_PAGES_TAB = 'Xu hướng';CFMOBI_POSTS_TAB = 'Mới nhất';            var AUDIOTHEME_TOUCH = ["iPhone","iPod","Android","BlackBerry9530","LG-TU915 Obigo","LGE VX","webOS","iPad","Microsoft Surface","Samsung Galaxy"];
+            for (var i = 0; i < AUDIOTHEME_TOUCH.length; i++) {
+                if (navigator.userAgent.indexOf(AUDIOTHEME_TOUCH[i]) != -1) {
+                    document.write('<link rel="stylesheet" href="https:\/\/tiengdong.com\/wp-content\/themes\/a-tiengdong-theme\/assets\/css\/touch.css?ver=1798250395" type="text\/css" media="screen" charset="utf-8" \/>');
+
+                    //Minimize logo when searching on mobile
+                    //prokerala dot com
+                    document.addEventListener("DOMContentLoaded", function() {
+                        function toggleFocusClass(e) {
+                            var searchInput = document.querySelector('.search-input');
+                            searchInput.classList.toggle("focus-search-input", e.type === 'input' && e.target.value.trim() !== '');
+
+                            var logoImg = document.querySelector('.logo-img');
+                            logoImg.classList.toggle("blur-logo", e.type === 'input' && e.target.value.trim() !== '');
+                        }
+
+                        var searchInput = document.querySelector(".search-input");
+                        searchInput.addEventListener("input", toggleFocusClass);
+                        searchInput.addEventListener("blur", toggleFocusClass);
+                    });
+                    //End Minimize logo when searching on mobile
+
+                    break;
+                }
+            }
+                document.write('');
+        //
+        -->
+    </script>
+
+        <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-WQNFL68');</script>
+    <!-- End Google Tag Manager -->
+
+    <script>
+    //Bắt đầu chặn copy
+    document.addEventListener('copy', function (e) {
+      // Lấy phần tử đang được focus
+      const focusedElement = document.activeElement;
+
+      // Kiểm tra xem phần tử có phải là ô input hoặc ô nhập bình luận không
+      const isInputOrTextarea = focusedElement.tagName === 'INPUT' || focusedElement.tagName === 'TEXTAREA';
+
+      // Nếu là ô input hoặc ô nhập bình luận, không chặn copy
+      if (isInputOrTextarea) {
+        return;
+      }
+
+      // Ngược lại, chặn copy
+      e.preventDefault();
+    });
+    //Kết thúc chặn copy
+    </script>
+    <meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+
+	<!-- This site is optimized with the Yoast SEO plugin v29.0 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<meta name="description" content="Tải tiếng con cọp kêu hung dữ mp3 chất lượng cao. Nghe, download tiếng cọp kêu, gầm gừ mp3, tiếng cọp kêu như thế nào, tải tiếng cọp kêu, là tiếng của chúa tể rừng xanh..." />
+	<link rel="canonical" href="https://tiengdong.com/tieng-cop-keu-hung-du" />
+	<meta property="og:locale" content="vi_VN" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Tiếng Cọp kêu Hung Dữ mp3" />
+	<meta property="og:description" content="Tải tiếng con cọp kêu hung dữ mp3 chất lượng cao. Nghe, download tiếng cọp kêu, gầm gừ mp3, tiếng cọp kêu như thế nào, tải tiếng cọp kêu, là tiếng của chúa tể rừng xanh..." />
+	<meta property="og:url" content="https://tiengdong.com/tieng-cop-keu-hung-du" />
+	<meta property="og:site_name" content="TiengDong.com" />
+	<meta property="article:publisher" content="https://www.facebook.com/TiengDongCom" />
+	<meta property="article:published_time" content="2021-07-14T08:09:24+00:00" />
+	<meta property="article:modified_time" content="2024-10-20T12:38:31+00:00" />
+	<meta property="og:image" content="https://tiengdong.com/wp-content/uploads/thumbnail-default-tiengdong-all.jpg" />
+	<meta property="og:image:width" content="800" />
+	<meta property="og:image:height" content="450" />
+	<meta property="og:image:type" content="image/jpeg" />
+	<meta name="author" content="ĐộngRồi" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:creator" content="@tiengdongcom" />
+	<meta name="twitter:site" content="@tiengdongcom" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"Article","@id":"https:\/\/tiengdong.com\/tieng-cop-keu-hung-du#article","isPartOf":{"@id":"https:\/\/tiengdong.com\/tieng-cop-keu-hung-du"},"author":{"name":"ĐộngRồi","@id":"https:\/\/tiengdong.com\/#\/schema\/person\/4a27d4d1e2e74c0d4c7b2736fa3f5070"},"headline":"Tiếng Cọp kêu Hung Dữ","datePublished":"2021-07-14T08:09:24+00:00","dateModified":"2024-10-20T12:38:31+00:00","mainEntityOfPage":{"@id":"https:\/\/tiengdong.com\/tieng-cop-keu-hung-du"},"wordCount":94,"commentCount":0,"publisher":{"@id":"https:\/\/tiengdong.com\/#organization"},"keywords":["tiếng gầm rú","tiếng hổ kêu","tiếng thú hoang dã"],"articleSection":["Tiếng động vật hoang dã"],"inLanguage":"vi","potentialAction":[{"@type":"CommentAction","name":"Comment","target":["https:\/\/tiengdong.com\/tieng-cop-keu-hung-du#respond"]}]},{"@type":"WebPage","@id":"https:\/\/tiengdong.com\/tieng-cop-keu-hung-du","url":"https:\/\/tiengdong.com\/tieng-cop-keu-hung-du","name":"Tiếng Cọp kêu Hung Dữ mp3","isPartOf":{"@id":"https:\/\/tiengdong.com\/#website"},"datePublished":"2021-07-14T08:09:24+00:00","dateModified":"2024-10-20T12:38:31+00:00","description":"Tải tiếng con cọp kêu hung dữ mp3 chất lượng cao. Nghe, download tiếng cọp kêu, gầm gừ mp3, tiếng cọp kêu như thế nào, tải tiếng cọp kêu, là tiếng của chúa tể rừng xanh...","breadcrumb":{"@id":"https:\/\/tiengdong.com\/tieng-cop-keu-hung-du#breadcrumb"},"inLanguage":"vi","potentialAction":[{"@type":"ReadAction","target":["https:\/\/tiengdong.com\/tieng-cop-keu-hung-du"]}]},{"@type":"BreadcrumbList","@id":"https:\/\/tiengdong.com\/tieng-cop-keu-hung-du#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https:\/\/tiengdong.com\/"},{"@type":"ListItem","position":2,"name":"Tiếng động vật","item":"https:\/\/tiengdong.com\/tieng-dong-vat"},{"@type":"ListItem","position":3,"name":"Tiếng động vật hoang dã","item":"https:\/\/tiengdong.com\/tieng-dong-vat\/hoang-da"},{"@type":"ListItem","position":4,"name":"Tiếng Cọp kêu Hung Dữ"}]},{"@type":"WebSite","@id":"https:\/\/tiengdong.com\/#website","url":"https:\/\/tiengdong.com\/","name":"TiengDong.com","description":"Download hiệu ứng âm thanh","publisher":{"@id":"https:\/\/tiengdong.com\/#organization"},"alternateName":"TiengDong.com","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/tiengdong.com\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"vi"},{"@type":"Organization","@id":"https:\/\/tiengdong.com\/#organization","name":"TiengDong.com","alternateName":"TiengDong.com","url":"https:\/\/tiengdong.com\/","logo":{"@type":"ImageObject","inLanguage":"vi","@id":"https:\/\/tiengdong.com\/#\/schema\/logo\/image\/","url":"https:\/\/tiengdong.com\/wp-content\/uploads\/thumbnail-default-tiengdong-all.jpg","contentUrl":"https:\/\/tiengdong.com\/wp-content\/uploads\/thumbnail-default-tiengdong-all.jpg","width":800,"height":450,"caption":"TiengDong.com"},"image":{"@id":"https:\/\/tiengdong.com\/#\/schema\/logo\/image\/"},"sameAs":["https:\/\/www.facebook.com\/TiengDongCom","https:\/\/x.com\/tiengdongcom"]},{"@type":"Person","@id":"https:\/\/tiengdong.com\/#\/schema\/person\/4a27d4d1e2e74c0d4c7b2736fa3f5070","name":"ĐộngRồi","image":{"@type":"ImageObject","inLanguage":"vi","@id":"https:\/\/secure.gravatar.com\/avatar\/7c39ba42a52ca53f738f789b25cd382643262064ece80562b7f507cd47847c43?s=96&d=mm&r=g","url":"https:\/\/secure.gravatar.com\/avatar\/7c39ba42a52ca53f738f789b25cd382643262064ece80562b7f507cd47847c43?s=96&d=mm&r=g","contentUrl":"https:\/\/secure.gravatar.com\/avatar\/7c39ba42a52ca53f738f789b25cd382643262064ece80562b7f507cd47847c43?s=96&d=mm&r=g","caption":"ĐộngRồi"},"url":"https:\/\/tiengdong.com\/author\/dongroi"}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--text-shadow--light: 0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3);--wp--preset--text-shadow--strong: 0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5);--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-light-text-shadow{text-shadow: var(--wp--preset--text-shadow--light) !important;}.has-strong-text-shadow{text-shadow: var(--wp--preset--text-shadow--strong) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='audio-playlist-frontend-css' href='https://tiengdong.com/wp-content/plugins/a-audio-playlist/assets/css/frontend.css?ver=1798250586' media='all' />
+<link rel='stylesheet' id='aautotag-css' href='https://tiengdong.com/wp-content/plugins/a-auto-tag/assets/public/css/public.css?ver=1798250589' media='all' />
+<link rel='stylesheet' id='dashicons-css' href='https://tiengdong.com/wp-includes/css/dashicons.min.css?ver=7.2' media='all' />
+<link rel='stylesheet' id='a-mp3-downloader-style-css' href='https://tiengdong.com/wp-content/plugins/a-mp3-downloader/includes/../assets/style.css?ver=1798250610' media='all' />
+<link rel='stylesheet' id='asf-style-css' href='https://tiengdong.com/wp-content/plugins/a-simple-favorites/assets/css/main-style.css?ver=1796864040' media='all' />
+<link rel='stylesheet' id='asf-play-button-style-css' href='https://tiengdong.com/wp-content/plugins/a-simple-favorites/assets/css/play-button.css?ver=1.0.0' media='all' />
+<link rel='stylesheet' id='a-smart-suggestions-css' href='https://tiengdong.com/wp-content/plugins/a-smart-suggestions/assets/style.css?ver=1796864045' media='all' />
+<link rel='stylesheet' id='avc-styles-css' href='https://tiengdong.com/wp-content/plugins/a-view-counter/assets/css/avc-styles.css?ver=1797371856' media='all' />
+<style id="a-ads-custom-ext-inline-css">
+.aadsc-1 {text-align: center; background: #9f9f9f; margin:0px auto;max-height: 320px;}
+.aadsc-2 {text-align: center; background: #f3f3f3; margin:0px auto;}
+.aadsc-3 {text-align: center; background: # f3f3f3; margin:0px auto;}
+.aadsc-4 {text-align: center; background: #f3f3f3; margin:0px auto;}
+.aadsc-5 {text-alignA: center; backgroundA: #f3f3f3; marginA:0px auto;}
+.aadsc-6 {text-align: center; background: #f3f3f3; margin:0px auto;}
+.aadsc-7 {text-align: center; background: #f3f3f3; margin:0px auto;}
+.aadsc-8 {text-align: center; margin: 10px 0 0 0; padding: 0px 10px 0 0; float: left; width: 250px; height: 250px;}
+.aadsc-9 {text-align: center; background: #f3f3f3;margin:0px auto;}
+.aadsc-10 {text-align: center; background: #f3f3f3;margin:0px auto;}
+.aadsc-11 {text-align: center; background: #f3f3f3;margin:0px auto;}
+@media (min-width: 1200px) { #adBottom {display:none;} }
+#adBottom { position: fixed; text-align:center; bottom: 0px; width:100%; z-index:999;left:0px}
+.bannerbottom1 {margin-top: 0px; background-color: #f3f3f3; padding: 3px; text-decoration: none; position: relative; margin: 0px;}
+.close7 {cursor:pointer;position: absolute; top: -28px; right: 0px; font-size: 18px; font-weight: bold; text-decoration: none; color: #0a0a0a; background-color:#f3f3f3; text-align: center; border: none; border-radius: 12px 0 0 0; width: 24px; height: 29px; }
+.close7:hover {background: #bbb;}
+@media screen and (min-width: 0px) and (max-width: 700px) {
+     .aadsc-10{display:block}
+     .parallax{max-height:500px;display: flex;align-items: center;text-align: center;}
+     .adbottom-empty-box {height: 95px;background: #7eb0bf;}
+}
+/* Mobile */
+@media (max-width:  1199px) {
+    .adbottom-empty-box {
+     height: 95px;
+     line-height: 95px;
+     color: #566466;
+     background: #232a2b;
+     text-align: center;
+    }
+}
+/* Desktops and laptops */
+@media (min-width: 1200px) {
+      .adbottom-empty-box {
+          display: none;
+      }
+}
+
+.aadsc-20{text-align:center;background:#f3f3f3;margin:0px auto;}
+.aadsc-21{text-align:center;background:#f3f3f3;margin:0px auto;}
+.aadsc-22{text-align:center;background:#f3f3f3;margin:0px auto;}
+.aadsc-23{text-align:center;background:#f3f3f3;margin:0px auto;}
+.aadsc-24{text-align:center;background:#f3f3f3;margin:0px auto;}
+.aadsc-25{text-align:center;background:#f3f3f3;margin:0px auto;}
+.aadsc-26 {margin: 0; height: 90px;}
+.aadsc-19{text-align:center;background:#f3f3f3;margin:0px auto;}
+/*# sourceURL=a-ads-custom-ext-inline-css */
+</style>
+<link rel='stylesheet' id='ams-frontend-css' href='https://tiengdong.com/wp-content/plugins/a-media-support/public/assets/css/frontend.css?ver=1798250604' media='all' />
+<link rel='stylesheet' id='ams-audio-player-preview-css' href='https://tiengdong.com/wp-content/plugins/a-media-support/public/assets/css/audio-player-preview.css?ver=1798250604' media='all' />
+<link rel='stylesheet' id='ams-audio-player-detail-css' href='https://tiengdong.com/wp-content/plugins/a-media-support/public/assets/css/audio-player-detail.css?ver=1798250604' media='all' />
+<link rel='stylesheet' id='theme-styles-css' href='https://tiengdong.com/wp-content/themes/a-tiengdong-theme/assets/css/advanced.css?ver=1798250395' media='all' />
+<link rel='stylesheet' id='tiengdong-brand-reminder-css' href='https://tiengdong.com/wp-content/themes/a-tiengdong-theme/includes/suggestions/tiengdong-brand-reminder.css?ver=1798250395' media='all' />
+<link rel='stylesheet' id='custom-style-css' href='https://tiengdong.com/wp-content/themes/a-tiengdong-theme/style.css?ver=1798250395' media='all' />
+<link rel='stylesheet' id='additional-plugin-css' href='https://tiengdong.com/wp-content/themes/a-tiengdong-theme/assets/css/additional-plugin.css?ver=1798250395' media='all' />
+<link rel='stylesheet' id='multi-screen-css' href='https://tiengdong.com/wp-content/themes/a-tiengdong-theme/assets/css/multi-screen.css?ver=1798250395' media='all' />
+<link rel='stylesheet' id='misc-css' href='https://tiengdong.com/wp-content/themes/a-tiengdong-theme/assets/css/misc.css?ver=1798250395' media='all' />
+<link rel='stylesheet' id='celebration-css' href='https://tiengdong.com/wp-content/themes/a-tiengdong-theme/assets/css/celebration.css?ver=1798250395' media='all' />
+<link rel='stylesheet' id='bookmark-reminder-css' href='https://tiengdong.com/wp-content/themes/a-tiengdong-theme/assets/css/bookmark-reminder.css?ver=1798250395' media='all' />
+<script id="jquery-core-js" src="https://tiengdong.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://tiengdong.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0"></script>
+<script id="jquery-js-after">
+jQuery(function($){
+        var page = 2;
+        $("#load-more").on("click", function(){
+            var data = {
+                action: "load_posts_by_ajax",
+                page: page,
+                query: ajax_load_more_params.posts
+            };
+            $.ajax({
+                url: ajax_load_more_params.ajaxurl,
+                type: "POST",
+                data: data,
+                success: function(response){
+                    if(response) {
+                        $("#container").append(response);
+                        page++;
+                    } else {
+                        $("#load-more").hide();
+                    }
+                }
+            });
+        });
+    });
+//# sourceURL=jquery-js-after
+</script>
+<script id="aautotag-js" src="https://tiengdong.com/wp-content/plugins/a-auto-tag/assets/public/js/public.js?ver=1798250589"></script>
+<link rel="icon" href="https://tiengdong.com/wp-content/uploads/cropped-Tingdong-icon-32x32.jpg" sizes="32x32" />
+<link rel="icon" href="https://tiengdong.com/wp-content/uploads/cropped-Tingdong-icon-192x192.jpg" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://tiengdong.com/wp-content/uploads/cropped-Tingdong-icon-180x180.jpg" />
+<meta name="msapplication-TileImage" content="https://tiengdong.com/wp-content/uploads/cropped-Tingdong-icon-270x270.jpg" />
+
+<!-- BEGIN Analytics Insights v6.5.1 - https://wordpress.org/plugins/analytics-insights/ -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8FFTTJSLW6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', "G-8FFTTJSLW6");
+  if (window.performance) {
+    var timeSincePageLoad = Math.round(performance.now());
+    gtag('event', 'timing_complete', {
+      'name': 'load',
+      'value': timeSincePageLoad,
+      'event_category': 'JS Dependencies'
+    });
+  }
+</script>
+<!-- END Analytics Insights -->
+	
+	
+		
+	<!-- cua hotjar com -->
+		<script src="https://t.contentsquare.net/uxa/45d1da7d9a124.js"></script>
+	
+	
+
+    	
+                <!-- Facebook Pixel Code for Vietnam -->
+                <script>
+                    ! function(f, b, e, v, n, t, s) {
+                        if (f.fbq) return;
+                        n = f.fbq = function() {
+                            n.callMethod ?
+                                n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+                        };
+                        if (!f._fbq) f._fbq = n;
+                        n.push = n;
+                        n.loaded = !0;
+                        n.version = '2.0';
+                        n.queue = [];
+                        t = b.createElement(e);
+                        t.async = !0;
+                        t.src = v;
+                        s = b.getElementsByTagName(e)[0];
+                        s.parentNode.insertBefore(t, s)
+                    }(window, document, 'script',
+                        'https://connect.facebook.net/en_US/fbevents.js');
+                    fbq('init', '563747823132138');
+                    fbq('track', 'PageView');
+                </script>
+                <noscript><img height="1" width="1" style="display:none"
+                        src="https://www.facebook.com/tr?id=563747823132138&ev=PageView&noscript=1" /></noscript>
+                <!-- Facebook Pixel Code for Vietnam -->
+
+                <!-- Google tag (gtag.js) Google ads - Td.com - Traffic, Display, cau-noi-viral -->
+                <script async src="https://www.googletagmanager.com/gtag/js?id=AW-829738236"></script>
+                <script>
+                    window.dataLayer = window.dataLayer || [];
+
+                    function gtag() {
+                        dataLayer.push(arguments);
+                    }
+                    gtag('js', new Date());
+
+                    gtag('config', 'AW-829738236');
+                </script>
+        
+
+<link rel='stylesheet' id='mediaelement-css' href='https://tiengdong.com/wp-includes/js/mediaelement/mediaelementplayer-legacy.min.css?ver=4.2.17' media='all' />
+<link rel='stylesheet' id='wp-mediaelement-css' href='https://tiengdong.com/wp-includes/js/mediaelement/wp-mediaelement.min.css?ver=7.2' media='all' />
+
+</head>
+
+<body>
+
+            <!-- Google Tag Manager (noscript) -->
+        <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WQNFL68"
+                          height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+        <!-- End Google Tag Manager (noscript) -->
+    
+    <div id="wrapper">
+        <div style="right:0px;display:flex; max-width: 100% !important;" class="header-wrapper navbar-inverse headroom">
+            <div class="header-content">
+                <a rel="home" href="https://tiengdong.com">
+                    <div class="logo"><img src="https://tiengdong.com/wp-content/themes/a-tiengdong-theme/img/logo/tiengdong-com-vi-328-70.png" id="logo" class="logo-img" alt="TiengDong.com"></div>                </a>
+                
+<div class="box-search-form">
+    <form onsubmit="return handleTikTokMp3Search(event);" action="https://tiengdong.com/" class="search-form">
+        <input autocomplete="off" id="searchInput" oninput="showSuggestions(this.value)" type="search" value="" required placeholder="Nhập tiếng con vật cần tìm..." name="s" id="typer" class="search-input" type="text">
+        <button type="button" class="search-cancel-button" onclick="resetSearch()" onclick="hideSuggestions()"><svg width="26" height="26" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.0033 2.4C17.3053 2.4 21.6033 6.69807 21.6033 12C21.6033 17.3019 17.3053 21.6 12.0033 21.6C6.70139 21.6 2.40332 17.3019 2.40332 12C2.40332 6.69807 6.70139 2.4 12.0033 2.4ZM9.37464 8.53646C9.1408 8.37447 8.81749 8.39761 8.60921 8.60589L8.53978 8.68899C8.37779 8.92283 8.40093 9.24614 8.60921 9.45442L11.1548 12L8.60921 14.5456L8.53978 14.6287C8.37779 14.8625 8.40093 15.1858 8.60921 15.3941L8.69231 15.4635C8.92615 15.6255 9.24946 15.6024 9.45774 15.3941L12.0033 12.8485L14.5489 15.3941L14.632 15.4635C14.8658 15.6255 15.1892 15.6024 15.3974 15.3941L15.4669 15.311C15.6289 15.0772 15.6057 14.7539 15.3974 14.5456L12.8518 12L15.3974 9.45442L15.4669 9.37132C15.6289 9.13748 15.6057 8.81417 15.3974 8.60589L15.3143 8.53646C15.0805 8.37447 14.7572 8.39761 14.5489 8.60589L12.0033 11.1515L9.45774 8.60589L9.37464 8.53646Z"></path></svg></button>
+        <span class="span-spliter"></span>
+        <button type="submit" class="search-button">
+            <span class="icon-search-button">
+    			<svg class="shaking-hover" width="18" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><path d="M22 10C15.3726 10 10 15.3726 10 22C10 28.6274 15.3726 34 22 34C28.6274 34 34 28.6274 34 22C34 15.3726 28.6274 10 22 10ZM6 22C6 13.1634 13.1634 6 22 6C30.8366 6 38 13.1634 38 22C38 25.6974 36.7458 29.1019 34.6397 31.8113L43.3809 40.5565C43.7712 40.947 43.7712 41.5801 43.3807 41.9705L41.9665 43.3847C41.5759 43.7753 40.9426 43.7752 40.5521 43.3846L31.8113 34.6397C29.1019 36.7458 25.6974 38 22 38C13.1634 38 6 30.8366 6 22Z"></path></svg>			</span>
+        </button>
+    </form>
+	 <div id="suggestions"></div>
+</div>
+
+
+    <div class="menu-favorites-box">
+        
+    <a href="https://tiengdong.com/favorites">
+        <div class="asf-fav-menu-widget">
+            <div class="asf-fav-menu-button">
+                <span id="asf-fav-count">0</span>
+                <svg style="color: #f3da35" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="asf-bi-suit-heart" viewBox="0 0 16 16"><path d="M8 6.236L7.106 4.447c-.222-.443-.607-1.08-1.152-1.595C5.418 2.345 4.776 2 4 2 2.324 2 1 3.326 1 4.92c0 1.211.554 2.066 1.868 3.37.337.334.721.695 1.146 1.093C5.122 10.423 6.5 11.717 8 13.447c1.5-1.73 2.878-3.024 3.986-4.064.425-.398.81-.76 1.146-1.093C14.446 6.986 15 6.131 15 4.92 15 3.326 13.676 2 12 2c-.777 0-1.418.345-1.954.852-.545.515-.93 1.152-1.152 1.595L8 6.236zm.392 8.292a.513.513 0 0 1-.784 0c-1.601-1.902-3.05-3.262-4.243-4.381C1.3 8.208 0 6.989 0 4.92 0 2.755 1.79 1 4 1c1.6 0 2.719 1.05 3.404 2.008.26.365.458.716.596.992a7.55 7.55 0 0 1 .596-.992C9.281 2.049 10.4 1 12 1c2.21 0 4 1.755 4 3.92 0 2.069-1.3 3.288-3.365 5.227-1.193 1.12-2.642 2.48-4.243 4.38z" fill="#2d3436"></path></svg>
+            </div>
+        </div>
+    </a>
+            <div class="menu-favorite-divider"></div>
+        <div class="header-menu-toggle">
+    <a href="javascript:void(0);" id="menu-toggle-button">
+        <div class="menu-icon-container">
+			<div class="menu-toggle-icon">
+				<div class="hamburger-icon">
+					<span></span>
+					<span></span>
+					<span></span>
+			  	</div>
+			  	<div class="menu-text">MENU</div>
+			</div>
+        </div>
+    </a>
+</div>
+    <nav class="main-nav" id="main-menu-head" >
+        <ul class="nav-list">
+            
+            <li class="menu-item menu-heading-title">Danh mục âm thanh:</li><li class="menu-item"><a href="https://tiengdong.com/favorites">Dánh sách Yêu thích</a></li><li class="menu-item"><a href="https://tiengdong.com/sound-effect-generator">Trình Tạo Hiệu Ứng Âm Thanh AI Miễn Phí</a></li><li class="menu-item"><a href="https://tiengdong.com/text-to-speech">Chuyển Văn Bản thành Tiếng Đọc</a></li><li class="menu-item"><a href="https://tiengdong.com/tieng-cuoi">Tiếng cười</a></li><li class="menu-item"><a href="https://tiengdong.com/tieng-xe-co">Tiếng xe cộ</a></li><li class="menu-item"><a href="https://tiengdong.com/cau-noi-viral">Câu nói Viral Việt Nam</a></li><li class="menu-item"><a href="https://tiengdong.com/am-thanh-meme">Âm thanh meme Việt Nam</a></li><li class="menu-item"><a href="https://tiengdong.com/am-thanh-anime">Âm thanh Anime</a></li><li class="menu-item"><a href="https://tiengdong.com/tieng-con-nguoi">Tiếng con người</a></li><li class="menu-item"><a href="https://tiengdong.com/hieu-ung-am-thanh">Hiệu ứng âm thanh</a></li><li class="menu-item"><a href="https://tiengdong.com/danh-nhau-vu-khi">Đánh nhau, vũ khí</a></li><li class="menu-item"><a href="https://tiengdong.com/am-thanh-phep-thuat">Âm thanh phép thuật</a></li><li class="menu-item"><a href="https://tiengdong.com/am-thanh-hung-du-ghe-so">Âm thanh hung dữ ghê sợ</a></li><li class="menu-item"><a href="https://tiengdong.com/tieng-do-cong-nghe">Tiếng đồ công nghệ</a></li><li class="menu-item"><a href="https://tiengdong.com/tieng-thien-nhien">Tiếng thiên nhiên</a></li><li class="menu-item"><a href="https://tiengdong.com/tieng-dong-vat">Tiếng động vật</a></li><li class="menu-item"><a href="https://tiengdong.com/nhac-nen">Nhạc nền video</a></li><li class="menu-item"><a href="https://tiengdong.com/nhac-chuong">Nhạc chuông</a></li><li class="menu-item"><a href="https://tiengdong.com/video">Video dựng phim</a></li><li class="menu-item"><a href="/">Trang chủ</a></li><li class="menu-item close-menu"><a href="#close-menu">Đóng menu</a></li>        </ul>
+    </nav>
+
+<style>
+
+
+
+/* Css  Favorite header */
+
+    .header-wrapper .menu-favorites-box {
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-flex-direction: row;
+        -ms-flex-direction: row;
+        flex-direction: row;
+        -webkit-align-items: center;
+        -webkit-box-align: center;
+        -ms-flex-align: center;
+        align-items: center;
+        position: relative;
+    }
+
+
+/* Kết thúc css Favorite header */
+
+
+/* Bắt đầu css nút menu */
+.header-wrapper .menu-favorite-divider {
+    margin-left: 6px;
+    position: relative;
+}
+.header-menu-toggle {
+    margin: 0px 10px 0px 5px;
+}
+.header-menu-toggle a {
+	text-decoration: none!important;
+}
+.menu-favorites-box .menu-icon-container:hover,
+.menu-favorites-box .asf-fav-menu-widget:hover  {
+    border-radius: 3px;
+    box-shadow: 0 0 0 3px rgb(47 97 121 / 40%);
+} 
+
+.header-wrapper .menu-icon-container {
+    width: 34px;
+    height: 34px;
+    border: 0;
+    border-radius: 2px;
+    background: #f1f1f2;
+}
+
+.menu-toggle-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  font-family: sans-serif;
+  color: #2d3436;
+padding: 4px;
+}
+
+.menu-toggle-icon .hamburger-icon {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.menu-toggle-icon .hamburger-icon span {
+  width: 25px;
+  height: 3px;
+  background-color: #2d3436;
+  border-radius: 2px;
+}
+
+.menu-toggle-icon .menu-text {
+  margin-top: 0px;
+  font-size: 9px;
+}
+
+/* Kết thúc css nút menu */
+
+.categories .chua-phan-loai {
+            display: none;
+}
+
+/* Bắt đầu css danh sách menu header */
+
+#main-menu-head {
+    width: 300px;
+    max-height: 80vh;
+    overflow-y: auto; /* Bật thanh cuộn dọc khi cần */
+    display: none;
+    flex-direction: column;
+    background: #fff;
+    position: absolute;
+    top: 44px;
+    right: 10px;
+    padding: 0;
+    border-radius: 8px;
+    z-index: 10000;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.70);
+}
+
+/* Hiện menu khi có class "active" */
+#main-menu-head.active {
+    display: flex;
+}
+#main-menu-head ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+#main-menu-head .menu-heading-title {
+    font-weight: bold;
+    font-size: 100%;
+    text-align: center;
+    padding: 4px 0px;
+} /* Chỉ hiện với thành viên */
+
+#main-menu-head .menu-item {
+    border-bottom: 1px solid #e4e4e4;
+}
+#main-menu-head .nav-list .menu-item:last-child {
+    border-bottom: none !important;
+}
+
+#main-menu-head .nav-list li a,
+#main-menu-head .nav-list li a:visited {
+    display: block;
+    padding: 5px 10px;
+    color: #306179;
+    text-decoration: none;
+}
+#main-menu-head .nav-list li a:hover {
+    background-color: #2d3436;
+    color: #fff;
+}
+
+/* Đóng menu*/
+#main-menu-head .menu-item:last-child {
+    position: sticky;
+    bottom: 0;
+    background: #fff;
+    z-index: 10;
+    border-top: 1px solid #e4e4e4;
+    border-bottom: none !important;
+}
+#main-menu-head .close-menu {
+    text-align: center;
+}
+
+/* Làm đẹp thanh cuộn trông mượt hơn trên trình duyệt hiện đại */
+#main-menu-head::-webkit-scrollbar {
+    width: 4px;
+}
+#main-menu-head::-webkit-scrollbar-thumb {
+    background-color: rgba(78, 78, 78, 0.2);
+    border-radius: 2px;
+}
+#main-menu-head::-webkit-scrollbar-track {
+    background: transparent;
+}
+/* Kết thúc css danh sách menu header */
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    const toggleBtn = document.getElementById('menu-toggle-button');
+    const menu = document.getElementById('main-menu-head');
+
+    if (toggleBtn && menu) {
+        // Toggle menu khi bấm nút
+        toggleBtn.addEventListener('click', function (event) {
+            event.stopPropagation(); // Không lan ra document
+            menu.classList.toggle('active');
+        });
+
+        // Ngăn sự kiện click bên trong menu làm ẩn menu
+        menu.addEventListener('click', function (event) {
+            event.stopPropagation();
+        });
+
+        // Click bên ngoài menu thì ẩn menu
+        document.addEventListener('click', function () {
+            if (menu.classList.contains('active')) {
+                menu.classList.remove('active');
+            }
+        });
+
+        // Đóng menu khi bấm vào link "Đóng menu"
+        const closeMenuItem = menu.querySelector('a[href="#close-menu"]');
+        if (closeMenuItem) {
+            closeMenuItem.addEventListener('click', function (e) {
+                e.preventDefault();
+                menu.classList.remove('active');
+            });
+        }
+    }
+});
+</script>
+
+    </div>
+            </div>
+        </div>
+
+        		<div class="group"><div class="aadsc-20"><!-- TD_DauTrang_Single_Auto --><ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-9442817857574854"
+     data-ad-slot="8818395387"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script> </div></div>
+
+
+
+<!--
+<div class="animated-text">
+    <span>Chào</span>
+    <span>&nbsp;</span>
+    <span>bạn!</span>
+     <span>&nbsp;</span>
+     <br/>
+    <span>Hết</span>
+    <span>&nbsp;</span>
+    <span>TẾT</span>
+    <span>&nbsp;</span>
+    <span>rồi,</span>
+    <span>&nbsp;</span>
+    <span>bắt</span>
+    <span>&nbsp;</span>
+    <span>đầu</span>
+    <span>&nbsp;</span>
+    <span>CÀY</span>
+    <span>&nbsp;</span>
+    <span>thôi</span>
+    <span>&nbsp;</span>
+    <span>nào.</span><br/>
+    <span>Tiếng</span>
+    <span>Động</span>
+    <span>.com</span>
+  </div>
+-->
+
+
+<style>
+.animated-text{
+    color: #fff;
+    padding: 2px 15px;
+    margin: 10px;
+    border-radius: 6px;
+    background: linear-gradient(93.14deg,#ce1818 32.01%,#ffe660 149.92%);
+}
+
+.animated-text span {
+  margin: -2.3px;
+  display: inline-block;
+  opacity: 0;
+  transform: translateX(-20px);
+  animation: slideIn 0.5s forwards;
+}
+
+@keyframes slideIn {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animated-text span:nth-child(1) { animation-delay: 0.1s; }
+.animated-text span:nth-child(2) { animation-delay: 0.2s; }
+.animated-text span:nth-child(3) { animation-delay: 0.3s; }
+.animated-text span:nth-child(4) { animation-delay: 0.4s; }
+.animated-text span:nth-child(6) { animation-delay: 0.5s; }
+.animated-text span:nth-child(7) { animation-delay: 0.6s; }
+.animated-text span:nth-child(8) { animation-delay: 0.7s; }
+.animated-text span:nth-child(9) { animation-delay: 0.8s; }
+.animated-text span:nth-child(10) { animation-delay: 0.9s; }
+.animated-text span:nth-child(11) { animation-delay: 1.0s; }
+.animated-text span:nth-child(12) { animation-delay: 1.1s; }
+.animated-text span:nth-child(13) { animation-delay: 1.2s; }
+.animated-text span:nth-child(14) { animation-delay: 1.3s; }
+.animated-text span:nth-child(15) { animation-delay: 1.4s; }
+.animated-text span:nth-child(16) { animation-delay: 1.5s; }
+.animated-text span:nth-child(17) { animation-delay: 1.6s; }
+.animated-text span:nth-child(18) { animation-delay: 1.7s; }
+.animated-text span:nth-child(19) { animation-delay: 1.8s; }
+.animated-text span:nth-child(20) { animation-delay: 1.9s; }
+.animated-text span:nth-child(21) { animation-delay: 2.0s; }
+.animated-text span:nth-child(22) { animation-delay: 2.1s; }
+.animated-text span:nth-child(23) { animation-delay: 2.2s; }
+.animated-text span:nth-child(24) { animation-delay: 2.3s; }
+.animated-text span:nth-child(25) { animation-delay: 2.4s; }
+.animated-text span:nth-child(26) { animation-delay: 2.5s; }
+.animated-text span:nth-child(27) { animation-delay: 2.6s; }
+.animated-text span:nth-child(28) { animation-delay: 2.7s; }
+.animated-text span:nth-child(29) { animation-delay: 2.8s; }
+.animated-text span:nth-child(30) { animation-delay: 2.9s; }
+.animated-text span:nth-child(31) { animation-delay: 3.0s; }
+.animated-text span:nth-child(32) { animation-delay: 3.1s; }
+.animated-text span:nth-child(33) { animation-delay: 3.2s; }
+.animated-text span:nth-child(34) { animation-delay: 3.3s; }
+.animated-text span:nth-child(35) { animation-delay: 3.4s; }
+.animated-text span:nth-child(36) { animation-delay: 3.5s; }
+.animated-text span:nth-child(37) { animation-delay: 3.6s; }
+.animated-text span:nth-child(38) { animation-delay: 3.7s; }
+.animated-text span:nth-child(39) { animation-delay: 3.8s; }
+.animated-text span:nth-child(40) { animation-delay: 3.9s; }
+.animated-text span:nth-child(41) { animation-delay: 4.0s; }
+</style>
+
+
+    <div class="group" id="search-main">
+        <center><div class="aadsc-25"><!-- TD_TrenOTimKiem_300x50 -->
+<ins class="adsbygoogle"
+     style="display:inline-block;width:320px;height:100px"
+     data-ad-client="ca-pub-9442817857574854"
+     data-ad-slot="6022685277"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script> </div></center>
+        <div class="search-main">
+            <form onsubmit="return handleTikTokMp3Search(event);" method="get" action="https://tiengdong.com/" class="search-form">
+                    <input type="search" value="" required placeholder="Nhập tiếng con vật cần tìm..." name="s" id="search-main-input" class="search-input">
+                    <button type="button" class="search-cancel-button" onclick="resetSearchSearchMain()"><svg width="26" height="26" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.0033 2.4C17.3053 2.4 21.6033 6.69807 21.6033 12C21.6033 17.3019 17.3053 21.6 12.0033 21.6C6.70139 21.6 2.40332 17.3019 2.40332 12C2.40332 6.69807 6.70139 2.4 12.0033 2.4ZM9.37464 8.53646C9.1408 8.37447 8.81749 8.39761 8.60921 8.60589L8.53978 8.68899C8.37779 8.92283 8.40093 9.24614 8.60921 9.45442L11.1548 12L8.60921 14.5456L8.53978 14.6287C8.37779 14.8625 8.40093 15.1858 8.60921 15.3941L8.69231 15.4635C8.92615 15.6255 9.24946 15.6024 9.45774 15.3941L12.0033 12.8485L14.5489 15.3941L14.632 15.4635C14.8658 15.6255 15.1892 15.6024 15.3974 15.3941L15.4669 15.311C15.6289 15.0772 15.6057 14.7539 15.3974 14.5456L12.8518 12L15.3974 9.45442L15.4669 9.37132C15.6289 9.13748 15.6057 8.81417 15.3974 8.60589L15.3143 8.53646C15.0805 8.37447 14.7572 8.39761 14.5489 8.60589L12.0033 11.1515L9.45774 8.60589L9.37464 8.53646Z"></path></svg></button>
+				<button type="submit" class="search-button"><div class="shaking">Tìm</div></button>
+            </form>
+        </div>
+        <div class="clear"></div>
+        <ul class="sugg-search-tag-play"><li>                <a href="https://tiengdong.com/tieng-ho-keu-hung-du"><span class="audio-play-icon"></span>Tiếng Hổ kêu hung dữ</a>
+                </li><li>                <a href="https://tiengdong.com/tieng-thu-rung-keu"><span class="audio-play-icon"></span>Tiếng Thú Rừng kêu</a>
+                </li><li>                <a href="https://tiengdong.com/tieng-tac-ke-keu"><span class="audio-play-icon"></span>Tiếng Tắc Kè kêu</a>
+                </li></ul>    </div>
+ 
+                    <!-- Giao diện tts -->
+            <h2 class="table-title">Chuyển văn bản thành giọng nói:</h2>
+            <div class="group">
+                <a href="https://tiengdong.com/text-to-speech?utm_source=tts.bv&utm_medium=tts.bv&utm_campaign=tts.bv.textarea"
+                target="_blank" style="text-decoration:none;">
+                    <div class="ftts-textarea">
+                        Nhập văn bản cần chuyển đổi sang giọng nói...
+                    </div>
+                    <div class="ftts-button">
+                        Chuyển đổi sang giọng nói
+                    </div>
+                </a>
+
+                <div style="text-align: center; display: block; margin-top:2px;">
+                    <a style="text-decoration: none; text-align: center;" 
+                    href="https://tiengdong.com/text-to-speech?utm_source=tts.bv&utm_medium=tts.bv&utm_campaign=tts.bv.link" 
+                    target="_blank">
+                        Xin mời sử dụng công cụ <strong>Chuyển Chữ</strong> thành <strong>Giọng Đọc</strong> này tại đây!
+                    </a>
+                </div>
+            </div>
+        
+
+    <style>
+        .ftts-textarea {
+            display: block;
+            width: 100%;
+            height: 90px;
+            padding: 2px 8px;
+            padding-bottom: 20px;
+            margin: 4px 0;
+            border: 2px solid #f6f6f6;
+            color: #757575;
+            font-style: italic;
+            font-size: 95%;
+            border-radius: 5px;
+            box-sizing: border-box;
+            resize: none;
+        }
+        .ftts-textarea:hover {
+            border: 2px solid #4353ff;
+        }
+
+        .ftts-button {
+            display: inline-block;
+            background-color: #3c4145;
+            color: #e9eae9;
+            line-height: 1.4;
+            padding: 2px 12px;
+            margin: 2px 0px;
+            border: none;
+            border-radius: 5px;
+            font-size: 100%;
+            text-shadow: 0 0 0 transparent;
+            transition: all 0.2s ease;
+            cursor: pointer;
+            text-align: center;
+        }
+        .ftts-button:hover {
+            color: #fff;
+            background: #4353ff;
+            text-shadow: 0 0 1px rgba(255, 255, 255, 0.3);
+            transform: translateY(-1px);
+        }
+    </style>
+
+    <link rel="stylesheet" href="https://tiengdong.com/wp-content/plugins/a-text-to-speech/includes/assets/style.css?ver=17559147344" type="text/css" media="all" />
+    <div id="content" class="group">
+            <h1>
+                Tiếng Cọp kêu Hung Dữ            </h1>
+            
+            <p>
+                <div class="aadsc-1"><!-- TD_TrenPlayAudio_320x320 --><ins class="adsbygoogle"
+     style="display:inline-block;width:320px;height:320px"
+     data-ad-client="ca-pub-9442817857574854"
+     data-ad-slot="8938003202"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script> </div>
+        <div class="tts-ads-container">
+            <a style="text-decoration: none; text-align: center;" 
+               href="https://tiengdong.com/text-to-speech?utm_source=tts.baiViet&utm_medium=tts.baiViet&utm_campaign=tts.baiViet" 
+               target="_blank">
+                Xin mời sử dụng công cụ <strong>Chuyển Chữ</strong> thành <strong>Giọng Đọc</strong> miễn phí tại đây! 
+                <span class="new-icon">New</span>
+            </a>
+        </div>
+        <style>
+            .tts-ads-container {
+                text-align: center;
+                padding: 10px;
+                margin: 10px 0px 0px 0px;
+                background:#fff79b;
+            }
+            .tts-ads-container a {
+                color: #1a74e8;
+            }
+            .tts-ads-container a strong {
+                color: blue;
+            }
+            .tts-ads-container .new-icon {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                background-color: #ff0000;
+                color: #ffd000;
+                padding: 1px 8px;
+                border-radius: 7px;
+                font-size: 75%;
+                line-height: 1;
+                animation: blink-new-icon 2.5s infinite;
+            }
+            @keyframes blink-new-icon {
+                0%, 100% { opacity: 1; }
+                50% { opacity: 0; }
+            }
+        </style>
+        <div class="audio-player-box"><audio class="wp-audio-shortcode" id="audio-30192-1" loop preload="none" style="width: 100%;" controls="controls"><source type="audio/mpeg" src="https://tiengdong.com/wp-content/uploads/Tieng-cop-keu-www_tiengdong_com.mp3?_=1" /><a href="https://tiengdong.com/wp-content/uploads/Tieng-cop-keu-www_tiengdong_com.mp3">https://tiengdong.com/wp-content/uploads/Tieng-cop-keu-www_tiengdong_com.mp3</a></audio></div>
+<div class="pagination-arelatedposts">
+    <span class="next-arelatedposts">
+                    <a href="https://tiengdong.com/tieng-cuoi-hai-kich">Hiệu ứng âm thanh tiếng cười Hài Kịch</a>
+            </span>
+    <span class="prev-arelatedposts">
+                    <a href="https://tiengdong.com/am-thanh-dung-nay-tat-ca-deu-dung-hop-ly">Âm thanh Đúng này, Tất cả đều đúng, Hợp lý &#8211; Độ Mixi</a>
+            </span>
+</div>
+<div class="clear"></div>
+
+<div class="related-post-new"><ul class="related-audio-list"><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-1253-17492-1" data-post-id="17492" onclick="playPauseAudio('ams-6cd-025351-1253-17492-1', 'https://tiengdong.com/wp-content/uploads/tieng-ho-gam-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-ho-gam">
+                                Tiếng Hổ Gầm                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="17492"><span>Yêu thích</span></button></div><div class="clear"></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-4406-3442-2" data-post-id="3442" onclick="playPauseAudio('ams-6cd-025351-4406-3442-2', 'https://tiengdong.com/wp-content/uploads/Tieng-cho-soi-hu-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-cho-soi-hu">
+                                Tiếng chó Sói hú                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="3442"><span>Yêu thích</span></button></div><div class="clear"></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-8420-4366-3" data-post-id="4366" onclick="playPauseAudio('ams-6cd-025351-8420-4366-3', 'https://tiengdong.com/wp-content/uploads/Tieng-gam-cua-su-tu-www-tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-gam-cua-su-tu">
+                                Tiếng gầm của Sư Tử                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="4366"><span>Yêu thích</span></button></div><div class="clear"></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-5548-3444-4" data-post-id="3444" onclick="playPauseAudio('ams-6cd-025351-5548-3444-4', 'https://tiengdong.com/wp-content/uploads/Tieng-gam-ru-cua-rong-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-gam-ru-cua-rong">
+                                Âm thanh tiếng gầm rú của Rồng                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="3444"><span>Yêu thích</span></button></div><div class="clear"></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-3157-32298-5" data-post-id="32298" onclick="playPauseAudio('ams-6cd-025351-3157-32298-5', 'https://tiengdong.com/wp-content/uploads/Tieng-chua-son-lam-gam-ru-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-chua-son-lam-gam-ru">
+                                Tiếng Chúa Sơn Lâm gầm rú                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="32298"><span>Yêu thích</span></button></div><div class="clear"></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-2292-30190-6" data-post-id="30190" onclick="playPauseAudio('ams-6cd-025351-2292-30190-6', 'https://tiengdong.com/wp-content/uploads/Tieng-con-ho-con-keu-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-con-ho-con-keu">
+                                Tiếng con Hổ con kêu                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="30190"><span>Yêu thích</span></button></div><div class="clear"></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-5401-32119-7" data-post-id="32119" onclick="playPauseAudio('ams-6cd-025351-5401-32119-7', 'https://tiengdong.com/wp-content/uploads/Tieng-bao-gam-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-bao-gam">
+                                Tiếng Báo gầm                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="32119"><span>Yêu thích</span></button></div><div class="clear"></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-3734-7666-8" data-post-id="7666" onclick="playPauseAudio('ams-6cd-025351-3734-7666-8', 'https://tiengdong.com/wp-content/uploads/Tieng-khi-keu-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-khi-keu">
+                                Tiếng Khỉ Kêu                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="7666"><span>Yêu thích</span></button></div><div class="clear"></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-7146-57118-9" data-post-id="57118" onclick="playPauseAudio('ams-6cd-025351-7146-57118-9', 'https://tiengdong.com/wp-content/uploads/nhac-chuong-doraemon-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/nhac-chuong-doraemon">
+                                Nhạc chuông Doraemon                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="57118"><span>Yêu thích</span></button></div><div class="clear"></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-1138-36514-10" data-post-id="36514" onclick="playPauseAudio('ams-6cd-025351-1138-36514-10', 'https://tiengdong.com/wp-content/uploads/Tieng-chuong-reo-den-gio-ra-choi-truong-hoc-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-chuong-reo-den-gio-ra-choi-truong-hoc">
+                                Tiếng Chuông reo đến giờ Ra Chơi trường học                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="36514"><span>Yêu thích</span></button></div><div class="clear"></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-5123-3686-11" data-post-id="3686" onclick="playPauseAudio('ams-6cd-025351-5123-3686-11', 'https://tiengdong.com/wp-content/uploads/Nhac-chuong-bao-thuc-samsung-mac-dinh-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/nhac-chuong-bao-thuc-samsung-mac-dinh">
+                                Nhạc chuông báo thức Samsung &#8211; Mặc định                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="3686"><span>Yêu thích</span></button></div><div class="clear"></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-3249-34066-12" data-post-id="34066" onclick="playPauseAudio('ams-6cd-025351-3249-34066-12', 'https://tiengdong.com/wp-content/uploads/Tieng-nem-cay-gay-go-xuong-dat-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-nem-cay-gay-thanh-go-xuong-dat">
+                                Tiếng ném cây Gậy, Thanh gỗ xuống đất                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="34066"><span>Yêu thích</span></button></div><div class="clear"></div></li></ul></div>        <div class="file-info">
+            <table>
+                <tbody>
+                    <tr>
+                        <td>Created by:</td>
+                        <td>League Of Sounds</td>
+                    </tr>
+                    <tr>
+                        <td>Thể loại:</td>
+                        <td><span class="category"><a class="hoang-da" href="https://tiengdong.com/tieng-dong-vat/hoang-da">Tiếng động vật hoang dã</a></span></td>
+                    </tr>
+                    <tr>
+                        <td>File size:</td>
+                        <td>962 KB - <span class="duration playing-bold">01:19</span></td>
+                    </tr>
+                    <tr>
+                        <td>Format:</td>
+                        <td>.mp3</td>
+                    </tr>
+                    <tr>
+                        <td>Popularity:</td>
+                        <td>
+                            6711&nbsp;Views / 662&nbsp;Downloads                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            Description: 
+            <span class="description">Tiếng cọp kêu hung dữ là âm thanh gầm gừ, dữ tợn của hổ dữ, âm thanh của chúa tể rừng xanh, của thế giới động vật và thiên nhiên hoang dã. Tiếng con cọp gầm gừ thể hiện sự tức giận, độc chiếm địa bàn, tiếng hổ kêu gào tượng trưng cho thiên nhiên hoang dã.</span>
+                    </div>
+                    </p>
+
+            <div class="aadsc-26"><center><!-- TD_TrenLinkTai_300x90 -->
+<ins class="adsbygoogle"
+     style="display:inline-block;width:300px;height:90px"
+     data-ad-client="ca-pub-9442817857574854"
+     data-ad-slot="5565087250"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script></center> </div><br /><div class="adownload-container row justify-content-center"><div class="button-item">            <a rel="nofollow" class="adownload-btn adownload-download" href="https://tiengdong.com/download/?file=true&#038;id=32306.30192" >
+                <img src="https://tiengdong.com/wp-content/plugins/a-media-support/public/assets/images/svg/save.svg" class="adownload-icon">
+                Download.MP3            </a>
+        </div><div class="col col-lg-2 col-md-4 col-sm-6 col-12">
+            <button class="asf-fav-button" data-id="30192">
+                <img src="https://tiengdong.com/wp-content/plugins/a-simple-favorites/assets/img/favorite.svg" class="asf-fav-button-icon"> Thêm vào yêu thích
+            </button>
+        </div>            <!-- Facebook Share Button -->
+            <div class="col col-lg-2 col-md-4 col-sm-6 col-12">
+                <a rel="nofollow noopener" target="_blank" class="adownload-btn adownload-share-facebook"
+                   href="https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftiengdong.com%2Ftieng-cop-keu-hung-du%3Futm_source%3Dfacebook%26utm_medium%3Dshare_button%26utm_campaign%3Dshared_from_tiengdong.com%26utm_content%3Dvi-09h53-30-12-2026"
+                   aria-label="Chia sẻ lên Facebook">
+                    <img src="https://tiengdong.com/wp-content/themes/a-tiengdong-theme/img/svg/share-arrow.svg" class="adownload-icon" alt="Facebook">
+                    <span>Chia sẻ Facebook</span>
+                </a>
+            </div>
+            <div class="col col-lg-2 col-md-6 col-sm-6 col-12">
+        <a href="javascript:void(0)" class="adownload-btn adownload-link" 
+           data-content="https://tiengdong.com/tieng-cop-keu-hung-du?utm_source=copylink&#038;utm_medium=share_button&#038;utm_campaign=shared_from_tiengdong.com&#038;utm_content=vi-09h53-30-12-2026" 
+           data-delay="3" 
+           data-tooltip="Đã sao chép!"
+           aria-label="Đã sao chép liên kết">
+            <img src="https://tiengdong.com/wp-content/themes/a-tiengdong-theme/img/svg/copy_link.svg" class="adownload-icon" alt="Copy link">
+            Copy link        </a>
+    </div>
+            <div class="col col-lg-2 col-md-6 col-sm-6 col-12">
+            <a href="https://tiengdong.com/report/?postid=30192" 
+               class="adownload-btn adownload-download report-post-link" 
+               target="_blank" rel="noopener noreferrer">
+                <img src="https://tiengdong.com/wp-content/themes/a-tiengdong-theme/img/svg/warning.svg" 
+                     class="adownload-icon" 
+                     alt="Warning">
+                Báo cáo bài viết            </a>
+        </div>
+        </div><p class="tags small"> <span class="tag">Chủ đề:</span> <span class="tag"><a href="https://tiengdong.com/tag/tieng-gam-ru" rel="tag">tiếng gầm rú</a></span> <span class="tag"><a href="https://tiengdong.com/tag/tieng-ho-keu" rel="tag">tiếng hổ kêu</a></span> <span class="tag"><a href="https://tiengdong.com/tag/tieng-thu-hoang-da" rel="tag">tiếng thú hoang dã</a></span></p><p><ul id="related-posts-list"><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-8462-33518-13" data-post-id="33518" onclick="playPauseAudio('ams-6cd-025351-8462-33518-13', 'https://tiengdong.com/wp-content/uploads/Tieng-cao-keu-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-cao-keu">
+                                Tiếng Cáo kêu                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="33518"><span>Yêu thích</span></button></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-6040-44030-14" data-post-id="44030" onclick="playPauseAudio('ams-6cd-025351-6040-44030-14', 'https://tiengdong.com/wp-content/uploads/tieng-ho-keu-hung-du-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-ho-keu-hung-du">
+                                Tiếng Hổ kêu hung dữ                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="44030"><span>Yêu thích</span></button></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-3358-23844-15" data-post-id="23844" onclick="playPauseAudio('ams-6cd-025351-3358-23844-15', 'https://tiengdong.com/wp-content/uploads/Tieng-con-gau-keu-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-con-gau-keu-gam-gu">
+                                Tiếng con Gấu kêu, gầm gừ                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="23844"><span>Yêu thích</span></button></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-7057-17046-16" data-post-id="17046" onclick="playPauseAudio('ams-6cd-025351-7057-17046-16', 'https://tiengdong.com/wp-content/uploads/tieng-chon-den-keu-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-chon-den-keu">
+                                Tiếng Chồn Đèn kêu                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="17046"><span>Yêu thích</span></button></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-1036-16555-17" data-post-id="16555" onclick="playPauseAudio('ams-6cd-025351-1036-16555-17', 'https://tiengdong.com/wp-content/uploads/Tieng-vuon-hu-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-vuon-hu">
+                                Tiếng Vượn Hú                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="16555"><span>Yêu thích</span></button></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-5789-33524-18" data-post-id="33524" onclick="playPauseAudio('ams-6cd-025351-5789-33524-18', 'https://tiengdong.com/wp-content/uploads/Tieng-linh-cau-keu-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-linh-cau-keu">
+                                Tiếng Linh Cẩu kêu                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="33524"><span>Yêu thích</span></button></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-2123-37931-19" data-post-id="37931" onclick="playPauseAudio('ams-6cd-025351-2123-37931-19', 'https://tiengdong.com/wp-content/uploads/Tieng-het-gam-ru-cua-thay-ma-truoc-khi-chet-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-het-gam-ru-cua-thay-ma-truoc-khi-chet">
+                                Tiếng Hét, Gầm rú của thây ma trước khi chết                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="37931"><span>Yêu thích</span></button></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-1609-54403-20" data-post-id="54403" onclick="playPauseAudio('ams-6cd-025351-1609-54403-20', 'https://tiengdong.com/wp-content/uploads/tieng-cho-soi-thai-lan-keu-th-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-cho-soi-thai-lan-keu">
+                                Tiếng chó sói Thái Lan kêu                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="54403"><span>Yêu thích</span></button></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-6268-32933-21" data-post-id="32933" onclick="playPauseAudio('ams-6cd-025351-6268-32933-21', 'https://tiengdong.com/wp-content/uploads/Tieng-gam-te-giac-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-gam-te-giac">
+                                Tiếng gầm con Tê Giác                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="32933"><span>Yêu thích</span></button></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-5843-43223-22" data-post-id="43223" onclick="playPauseAudio('ams-6cd-025351-5843-43223-22', 'https://tiengdong.com/wp-content/uploads/tieng-gam-gu-hung-han-cua-con-thu-khong-lo-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-gam-gu-hung-han-cua-con-thu-khong-lo">
+                                Tiếng Gầm gừ Hung hãn của con Thú Khổng Lồ                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="43223"><span>Yêu thích</span></button></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-9438-32119-23" data-post-id="32119" onclick="playPauseAudio('ams-6cd-025351-9438-32119-23', 'https://tiengdong.com/wp-content/uploads/Tieng-bao-gam-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-bao-gam">
+                                Tiếng Báo gầm                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="32119"><span>Yêu thích</span></button></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-7286-13412-24" data-post-id="13412" onclick="playPauseAudio('ams-6cd-025351-7286-13412-24', 'https://tiengdong.com/wp-content/uploads/Tieng-con-lon-rung-keu-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-lon-rung-keu">
+                                Tiếng Lợn rừng kêu                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="13412"><span>Yêu thích</span></button></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-3528-107239-25" data-post-id="107239" onclick="playPauseAudio('ams-6cd-025351-3528-107239-25', 'https://tiengdong.com/wp-content/uploads/tieng-ran-ho-mang-keu-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-ran-ho-mang-keu">
+                                Tiếng Rắn Hổ Mang kêu                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="107239"><span>Yêu thích</span></button></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-2892-13623-26" data-post-id="13623" onclick="playPauseAudio('ams-6cd-025351-2892-13623-26', 'https://tiengdong.com/wp-content/uploads/Tieng-nhai-keu-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-nhai-keu">
+                                Tiếng Nhái kêu                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="13623"><span>Yêu thích</span></button></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-6187-47404-27" data-post-id="47404" onclick="playPauseAudio('ams-6cd-025351-6187-47404-27', 'https://tiengdong.com/wp-content/uploads/video-tyler1-help-meme-www_tiengdong_com.mp4')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/video-tyler1-help-meme">
+                                Video Tyler1 Help meme                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="47404"><span>Yêu thích</span></button></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-2952-112447-28" data-post-id="112447" onclick="playPauseAudio('ams-6cd-025351-2952-112447-28', 'https://tiengdong.com/wp-content/uploads/video-visual-hook-3s-nem-bong-chay-vao-man-hinh-danh-khong-trung-www_tiengdong_com.mp4')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/video-visual-hook-3s-nem-bong-chay-vao-man-hinh-danh-khong-trung">
+                                Video visual hook 3s ném bóng chày vào màn hình, đánh không trúng                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="112447"><span>Yêu thích</span></button></div></li></ul> <!-- #related-posts-list -->    <div class="load-more-related-posts">
+        <button href="#" id="load-more-related-posts">Xem thêm...»</button>
+    </div>
+
+
+	<div class="search-tag search-tag-align-items">
+	    <span class="search-tag-title small">Hãy tìm kiếm:&ensp;</span>
+	        <form method="get" action="https://tiengdong.com/" class="search-form">
+	                <input type="search" value="" required placeholder="Nhập tiếng con vật cần tìm..." name="s" class="search-input">
+	                <button type="reset" class="search-cancel-button"><svg width="26" height="26" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.0033 2.4C17.3053 2.4 21.6033 6.69807 21.6033 12C21.6033 17.3019 17.3053 21.6 12.0033 21.6C6.70139 21.6 2.40332 17.3019 2.40332 12C2.40332 6.69807 6.70139 2.4 12.0033 2.4ZM9.37464 8.53646C9.1408 8.37447 8.81749 8.39761 8.60921 8.60589L8.53978 8.68899C8.37779 8.92283 8.40093 9.24614 8.60921 9.45442L11.1548 12L8.60921 14.5456L8.53978 14.6287C8.37779 14.8625 8.40093 15.1858 8.60921 15.3941L8.69231 15.4635C8.92615 15.6255 9.24946 15.6024 9.45774 15.3941L12.0033 12.8485L14.5489 15.3941L14.632 15.4635C14.8658 15.6255 15.1892 15.6024 15.3974 15.3941L15.4669 15.311C15.6289 15.0772 15.6057 14.7539 15.3974 14.5456L12.8518 12L15.3974 9.45442L15.4669 9.37132C15.6289 9.13748 15.6057 8.81417 15.3974 8.60589L15.3143 8.53646C15.0805 8.37447 14.7572 8.39761 14.5489 8.60589L12.0033 11.1515L9.45774 8.60589L9.37464 8.53646Z"></path></svg></button>
+	                <button type="submit" class="search-button">Tìm</button>
+	        </form>
+		<br />
+		<br />
+		<center>
+	    <div class="aadsc-26"><center><!-- TD_TrenLinkTai_300x90 -->
+<ins class="adsbygoogle"
+     style="display:inline-block;width:300px;height:90px"
+     data-ad-client="ca-pub-9442817857574854"
+     data-ad-slot="5565087250"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script></center> </div>		</center>
+	</div>
+	<div class="clear"></div>
+	<hr />
+	</p>        <style>
+            @keyframes load-more-btn-spin { 100% { transform: rotate(360deg); } }
+            .load-more-btn-loading { opacity: 0.7; pointer-events: none; }
+        </style>
+        <script>
+        var ajaxurl = 'https://tiengdong.com/wp-admin/admin-ajax.php';
+
+        jQuery(document).ready(function($) {
+            var current_post_id  = 30192;
+            var skip_post_ids_all = [30192, 33518, 44030, 23844, 17046, 16555, 33524, 37931, 54403, 32933, 43223, 32119, 13412, 107239, 13623, 47404, 112447];
+
+            $('#load-more-related-posts').on('click', function(e) {
+                e.preventDefault();
+
+                var $btn = $(this);
+                if ($btn.hasClass('load-more-btn-loading')) return;
+
+                var originalHtml = $btn.html();
+                $btn.addClass('load-more-btn-loading').html('<svg style="width:16px;height:16px;vertical-align:middle;margin-right:5px;animation:load-more-btn-spin 1s linear infinite;" viewBox="0 0 50 50"><circle cx="25" cy="25" r="20" fill="none" stroke="currentColor" stroke-width="4" stroke-dasharray="31.4 31.4" stroke-linecap="round"></circle></svg> ' + originalHtml);
+
+                var data = {
+                    'action':           'acrp_load_more', // Gọi AJAX handler của plugin
+                    'current_post_id':  current_post_id,
+                    'skip_post_ids_all': skip_post_ids_all
+                };
+
+                $.post(ajaxurl, data, function(response) {
+                    $btn.removeClass('load-more-btn-loading').html(originalHtml);
+
+                    $('#related-posts-list').append(response);
+
+                    // Cập nhật skip_post_ids_all với các ID vừa nhận về
+                    $('#related-posts-list li:gt(' + (skip_post_ids_all.length - 1) + ')').each(function() {
+                        var post_id_attr = $(this).find('[data-post-id]').data('post-id');
+                        if (post_id_attr) {
+                            skip_post_ids_all.push(parseInt(post_id_attr));
+                        }
+                    });
+
+                    if (response.trim() === '') {
+                        $('#load-more-related-posts').hide();
+                        $('#related-posts-list').append('<div class="load-more-related-posts-notice"><p>Xin mời <strong><a href=\"#search-main\">sử dụng tính năng Tìm kiếm</a></strong> hoặc xem thêm ở trong danh mục: <strong>Tiếng động vật hoang dã</strong>.</p></div>');
+                    }
+                });
+            });
+        });
+        </script>
+        
+
+        </div><!--#content-->    <div class="tabbed">
+        <div id="recent_tab">
+            <h2 class="table-title" id="recent">Mới nhất</h2>
+            <ul class="disclosure table group"><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-4101-107239-29" data-post-id="107239" onclick="playPauseAudio('ams-6cd-025351-4101-107239-29', 'https://tiengdong.com/wp-content/uploads/tieng-ran-ho-mang-keu-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-ran-ho-mang-keu">
+                                Tiếng Rắn Hổ Mang kêu                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="107239"><span>Yêu thích</span></button></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-8423-22142-30" data-post-id="22142" onclick="playPauseAudio('ams-6cd-025351-8423-22142-30', 'https://tiengdong.com/wp-content/uploads/tieng-keu-cua-ran-duoi-chuong-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-keu-cua-ran-duoi-chuong">
+                                Tiếng kêu của Rắn Đuôi Chuông                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="22142"><span>Yêu thích</span></button></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-3501-51540-31" data-post-id="51540" onclick="playPauseAudio('ams-6cd-025351-3501-51540-31', 'https://tiengdong.com/wp-content/uploads/tieng-de-nhui-goi-nhau-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-de-nhui-goi-nhau">
+                                Tiếng Dế nhũi gọi nhau                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="51540"><span>Yêu thích</span></button></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-4764-38911-32" data-post-id="38911" onclick="playPauseAudio('ams-6cd-025351-4764-38911-32', 'https://tiengdong.com/wp-content/uploads/Tieng-bay-ruoi-vo-ve-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-bay-ruoi-vo-ve">
+                                Âm thanh tiếng Bầy ruồi Vo ve                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="38911"><span>Yêu thích</span></button></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-4419-33710-33" data-post-id="33710" onclick="playPauseAudio('ams-6cd-025351-4419-33710-33', 'https://tiengdong.com/wp-content/uploads/Tieng-con-ca-voi-keu-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-con-ca-voi-keu">
+                                Tiếng con cá Voi kêu                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="33710"><span>Yêu thích</span></button></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-4929-30190-34" data-post-id="30190" onclick="playPauseAudio('ams-6cd-025351-4929-30190-34', 'https://tiengdong.com/wp-content/uploads/Tieng-con-ho-con-keu-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-con-ho-con-keu">
+                                Tiếng con Hổ con kêu                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="30190"><span>Yêu thích</span></button></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-7797-23844-35" data-post-id="23844" onclick="playPauseAudio('ams-6cd-025351-7797-23844-35', 'https://tiengdong.com/wp-content/uploads/Tieng-con-gau-keu-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-con-gau-keu-gam-gu">
+                                Tiếng con Gấu kêu, gầm gừ                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="23844"><span>Yêu thích</span></button></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-9064-33501-36" data-post-id="33501" onclick="playPauseAudio('ams-6cd-025351-9064-33501-36', 'https://tiengdong.com/wp-content/uploads/Tieng-vooc-keu-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-vooc-keu">
+                                Tiếng Voọc kêu                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="33501"><span>Yêu thích</span></button></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-5560-33518-37" data-post-id="33518" onclick="playPauseAudio('ams-6cd-025351-5560-33518-37', 'https://tiengdong.com/wp-content/uploads/Tieng-cao-keu-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-cao-keu">
+                                Tiếng Cáo kêu                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="33518"><span>Yêu thích</span></button></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-9537-33524-38" data-post-id="33524" onclick="playPauseAudio('ams-6cd-025351-9537-33524-38', 'https://tiengdong.com/wp-content/uploads/Tieng-linh-cau-keu-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-linh-cau-keu">
+                                Tiếng Linh Cẩu kêu                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="33524"><span>Yêu thích</span></button></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-9601-32933-39" data-post-id="32933" onclick="playPauseAudio('ams-6cd-025351-9601-32933-39', 'https://tiengdong.com/wp-content/uploads/Tieng-gam-te-giac-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-gam-te-giac">
+                                Tiếng gầm con Tê Giác                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="32933"><span>Yêu thích</span></button></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-3504-33522-40" data-post-id="33522" onclick="playPauseAudio('ams-6cd-025351-3504-33522-40', 'https://tiengdong.com/wp-content/uploads/Tieng-con-chuot-tui-keu-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-con-chuot-tui-keu">
+                                Tiếng con Chuột Túi kêu                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="33522"><span>Yêu thích</span></button></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-1357-30614-41" data-post-id="30614" onclick="playPauseAudio('ams-6cd-025351-1357-30614-41', 'https://tiengdong.com/wp-content/uploads/Tieng-con-khi-con-keu-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-con-khi-con-keu">
+                                Tiếng con Khỉ con kêu                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="30614"><span>Yêu thích</span></button></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-4227-30109-42" data-post-id="30109" onclick="playPauseAudio('ams-6cd-025351-4227-30109-42', 'https://tiengdong.com/wp-content/uploads/Tieng-con-don-con-hon-keu-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-con-don-con-hon-keu">
+                                Tiếng con Don, con Hon kêu                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="30109"><span>Yêu thích</span></button></div></li></ul>        </div>
+        <div id="pages_tab">
+            <h2 class="table-title" id="pages">Xu hướng</h2>
+                <ul class="disclosure table group"><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-7642-51540-43" data-post-id="51540" onclick="playPauseAudio('ams-6cd-025351-7642-51540-43', 'https://tiengdong.com/wp-content/uploads/tieng-de-nhui-goi-nhau-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-de-nhui-goi-nhau">
+                                Tiếng Dế nhũi gọi nhau                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="51540"><span>Yêu thích</span></button></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-8317-107239-44" data-post-id="107239" onclick="playPauseAudio('ams-6cd-025351-8317-107239-44', 'https://tiengdong.com/wp-content/uploads/tieng-ran-ho-mang-keu-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-ran-ho-mang-keu">
+                                Tiếng Rắn Hổ Mang kêu                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="107239"><span>Yêu thích</span></button></div></li><li class="audio-play-item">        <div class="audio-player-preview-col">
+                            <button id="play-pause-button-ams-6cd-025351-2960-22142-45" data-post-id="22142" onclick="playPauseAudio('ams-6cd-025351-2960-22142-45', 'https://tiengdong.com/wp-content/uploads/tieng-keu-cua-ran-duoi-chuong-www_tiengdong_com.mp3')" type="button" aria-label="Play" class="button-play get-audio-player">
+                    <span class="icon-play"></span>
+                </button>
+                        </div>
+
+        <div class="title-link-col">
+            <a href="https://tiengdong.com/tieng-keu-cua-ran-duoi-chuong">
+                                Tiếng kêu của Rắn Đuôi Chuông                            </a>
+        </div>
+        <div class="favorite-col"><button class="asf-fav-inline-button" data-id="22142"><span>Yêu thích</span></button></div></li></ul>        </div>
+    </div>
+
+    <h2 id="menu" class="table-title">Thể loại</h2><ul class="disclosure table group"><li><a href="https://tiengdong.com/favorites">Dánh sách Yêu thích</a></li><li><a href="https://tiengdong.com/sound-effect-generator">Trình Tạo Hiệu Ứng Âm Thanh AI Miễn Phí</a></li><li><a href="https://tiengdong.com/text-to-speech">Chuyển Văn Bản thành Tiếng Đọc</a></li><li><a href="https://tiengdong.com/tieng-cuoi">Tiếng cười</a></li><li><a href="https://tiengdong.com/tieng-xe-co">Tiếng xe cộ</a></li><li><a href="https://tiengdong.com/cau-noi-viral">Câu nói Viral Việt Nam</a></li><li><a href="https://tiengdong.com/am-thanh-meme">Âm thanh meme Việt Nam</a></li><li><a href="https://tiengdong.com/am-thanh-anime">Âm thanh Anime</a></li><li><a href="https://tiengdong.com/tieng-con-nguoi">Tiếng con người</a></li><li><a href="https://tiengdong.com/hieu-ung-am-thanh">Hiệu ứng âm thanh</a></li><li><a href="https://tiengdong.com/danh-nhau-vu-khi">Đánh nhau, vũ khí</a></li><li><a href="https://tiengdong.com/am-thanh-phep-thuat">Âm thanh phép thuật</a></li><li><a href="https://tiengdong.com/am-thanh-hung-du-ghe-so">Âm thanh hung dữ ghê sợ</a></li><li><a href="https://tiengdong.com/tieng-do-cong-nghe">Tiếng đồ công nghệ</a></li><li><a href="https://tiengdong.com/tieng-thien-nhien">Tiếng thiên nhiên</a></li><li><a href="https://tiengdong.com/tieng-dong-vat">Tiếng động vật</a></li><li><a href="https://tiengdong.com/nhac-nen">Nhạc nền video</a></li><li><a href="https://tiengdong.com/nhac-chuong">Nhạc chuông</a></li><li><a href="https://tiengdong.com/video">Video dựng phim</a></li><li><a href="/">Trang chủ</a></li></ul><h2 class="table-title">Chủ đề</h2><div class="disclosure table group"><a href="https://tiengdong.com/tag/cau-noi-viral" class="tag-cloud-link tag-link-139 tag-link-position-1" style="font-size: 18px;" aria-label="câu nói Viral (180 mục)">câu nói Viral</a>, <a href="https://tiengdong.com/tag/nhac-chuong" class="tag-cloud-link tag-link-102 tag-link-position-2" style="font-size: 10.307692307692px;" aria-label="nhạc chuông (56 mục)">nhạc chuông</a>, <a href="https://tiengdong.com/tag/am-thanh-meme" class="tag-cloud-link tag-link-1726 tag-link-position-3" style="font-size: 14.461538461538px;" aria-label="âm thanh meme (106 mục)">âm thanh meme</a>, <a href="https://tiengdong.com/tag/am-thanh-hoat-hinh" class="tag-cloud-link tag-link-159 tag-link-position-4" style="font-size: 10.923076923077px;" aria-label="âm thanh hoạt hình (62 mục)">âm thanh hoạt hình</a>, <a href="https://tiengdong.com/tag/nhac-nen-video" class="tag-cloud-link tag-link-200 tag-link-position-5" style="font-size: 10px;" aria-label="nhạc nền video (54 mục)">nhạc nền video</a>, <a href="https://tiengdong.com/tag/tieng-sung" class="tag-cloud-link tag-link-263 tag-link-position-6" style="font-size: 10.615384615385px;" aria-label="tiếng Súng (59 mục)">tiếng Súng</a>, <a href="https://tiengdong.com/tag/vui-nhon-hai-huoc" class="tag-cloud-link tag-link-174 tag-link-position-7" style="font-size: 10.153846153846px;" aria-label="âm thanh vui nhộn hài hước (55 mục)">âm thanh vui nhộn hài hước</a>, <a href="https://tiengdong.com/tag/bat-ngo-ngac-nhien" class="tag-cloud-link tag-link-186 tag-link-position-8" style="font-size: 10.461538461538px;" aria-label="bất ngờ ngạc nhiên (58 mục)">bất ngờ ngạc nhiên</a>, <a href="https://tiengdong.com/tag/am-thanh-kinh-di" class="tag-cloud-link tag-link-143 tag-link-position-9" style="font-size: 14.153846153846px;" aria-label="âm thanh kinh dị (102 mục)">âm thanh kinh dị</a>, <a href="https://tiengdong.com/tag/am-thanh-danh-nhau" class="tag-cloud-link tag-link-164 tag-link-position-10" style="font-size: 10.153846153846px;" aria-label="âm thanh đánh nhau (55 mục)">âm thanh đánh nhau</a>, <a href="https://tiengdong.com/tag/cang-thang-hoi-hop" class="tag-cloud-link tag-link-145 tag-link-position-11" style="font-size: 12.769230769231px;" aria-label="căng thẳng hồi hộp (82 mục)">căng thẳng hồi hộp</a>, <a href="https://tiengdong.com/tag/tieng-cuoi" class="tag-cloud-link tag-link-137 tag-link-position-12" style="font-size: 12.461538461538px;" aria-label="tiếng Cười (79 mục)">tiếng Cười</a>, <a href="https://tiengdong.com/tag/sound-effect" class="tag-cloud-link tag-link-1220 tag-link-position-13" style="font-size: 13.384615384615px;" aria-label="sound effects (90 mục)">sound effects</a>, <a href="https://tiengdong.com/tag/meme-sound-effects" class="tag-cloud-link tag-link-5745 tag-link-position-14" style="font-size: 15.384615384615px;" aria-label="meme sound effects (121 mục)">meme sound effects</a>, <a href="https://tiengdong.com/tag/tieng-an-uong" class="tag-cloud-link tag-link-261 tag-link-position-15" style="font-size: 10.461538461538px;" aria-label="tiếng ăn uống (58 mục)">tiếng ăn uống</a>, <a href="https://tiengdong.com/tag/tieng-trong-nha-bep" class="tag-cloud-link tag-link-451 tag-link-position-16" style="font-size: 10.461538461538px;" aria-label="tiếng trong nhà bếp (58 mục)">tiếng trong nhà bếp</a></div>
+<div style="text-align: center;" class="back-to-top">
+    <a href="#top" class="top-button">Lên đầu trang</a>
+</div>
+
+<div id="footer">
+                                
+        <div id="bottom-menu"><ul><li><a href="https://tiengdong.com/about">Giới thiệu</a></li><li><a href="https://tiengdong.com/copyright">Bản quyền</a></li><li><a href="https://tiengdong.com/contact">Liên hệ</a></li></ul></div><p>Copyright (©) 2026 by <strong>TiếngĐộng.com</strong> (Vietnamese version). All Rights Reserved .<a rel="nofollow" href="https://tiengdong.com/wp-login.php">Đăng nhập</a></p><div class="avc-subscriber-count"><div class="avc-count"><span>94114</span> readers </div><div class="avc-stats">Feed Statistics</div></div>        <div class="clear"></div>
+    </div> <!-- div id footer -->
+
+    
+    <style type="text/css">
+    /* Bắt đầu css ngẫu nhiên */
+
+    .header-content:hover .logo {animation: logo-vibrate-effect 0.4s linear 12;}
+
+    .search-suggestions strong, .search-suggestions a {color: #238607!important;}
+
+    /* Kết thúc css ngẫu nhiên */
+
+
+    </style><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9442817857574854"
+     crossorigin="anonymous"></script><script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/a-tiengdong-theme/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+        <div id="adBottom" align="center">
+            <div class="close7" align="right">x</div>
+            <div class="bannerbottom1">
+                <center><div class="aadsc-11"><!-- TD_ADS_320x80_DinhVaoManHinh --><ins class="adsbygoogle"
+     style="display:inline-block;width:320px;height:80px"
+     data-ad-client="ca-pub-9442817857574854"
+     data-ad-slot="1367804174"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script> </div></center>
+            </div>
+        </div>
+        <script id="audio-playlist-frontend-js" src="https://tiengdong.com/wp-content/plugins/a-audio-playlist/assets/js/frontend.js?ver=1798250586"></script>
+<script id="aautotag-utilities-js-extra">
+var spyr_params = {"ajaxurl":"https://tiengdong.com/wp-admin/admin-ajax.php","nonce":"0849bba216"};
+//# sourceURL=aautotag-utilities-js-extra
+</script>
+<script id="aautotag-utilities-js" src="https://tiengdong.com/wp-content/plugins/a-auto-tag/assets/shared/js/utilities.js?ver=1798250589"></script>
+<script id="asf-script-js-extra">
+var asf_ajax = {"ajax_url":"https://tiengdong.com/wp-admin/admin-ajax.php","plugin_url":"https://tiengdong.com/wp-content/plugins/a-simple-favorites/","current_post_id":"30192","nonce":"bdefd18902","i18n":{"added_to_favorites":"\u0110\u00e3 th\u00eam v\u00e0o y\u00eau th\u00edch","add_to_favorites":"Th\u00eam v\u00e0o y\u00eau th\u00edch","no_favorites":"\u003Cstrong\u003EC\u00e1ch s\u1eed d\u1ee5ng Danh s\u00e1ch y\u00eau th\u00edch:\u003C/strong\u003E\u003Col\u003E\u003Cli\u003ENh\u1ea5p v\u00e0o n\u00fat \"\u003Cstrong\u003EY\u00eau th\u00edch\u003C/strong\u003E\" b\u00ean c\u1ea1nh ti\u00eau \u0111\u1ec1 b\u00e0i vi\u1ebft ho\u1eb7c \u00e2m thanh m\u00e0 b\u1ea1n mu\u1ed1n gi\u1eef l\u1ea1i.\u003C/li\u003E\u003Cli\u003EC\u00e1c m\u1ee5c y\u00eau th\u00edch c\u1ee7a b\u1ea1n s\u1ebd \u0111\u01b0\u1ee3c t\u1ef1 \u0111\u1ed9ng th\u00eam v\u00e0o danh s\u00e1ch tr\u00ean trang n\u00e0y.\u003C/li\u003E\u003Cli\u003EB\u1ea1n c\u00f3 th\u1ec3 quay l\u1ea1i b\u1ea5t c\u1ee9 l\u00fac n\u00e0o \u0111\u1ec3 xem l\u1ea1i m\u1ee5c y\u00eau th\u00edch \u0111\u00e3 l\u01b0u.\u003C/li\u003E\u003C/ol\u003E\ud83d\udc49 Danh s\u00e1ch c\u1ee7a b\u1ea1n hi\u1ec7n \u0111ang tr\u1ed1ng. S\u1eed d\u1ee5ng t\u00ednh n\u0103ng \u003Cstrong\u003E\u00d4 t\u00ecm ki\u1ebfm\u003C/strong\u003E \u0111\u1ec3 th\u00eam m\u1ee5c v\u00e0o m\u1ee5c y\u00eau th\u00edch ho\u1eb7c quay l\u1ea1i \u003Cstrong\u003E\u003Ca href=\"https://tiengdong.com/\"\u003ETrang ch\u1ee7\u003C/a\u003E\u003C/strong\u003E \u0111\u1ec3 b\u1eaft \u0111\u1ea7u!\u003Cbr\u003E\u26a0\ufe0f L\u01b0u \u00fd: Danh s\u00e1ch y\u00eau th\u00edch n\u00e0y s\u1ebd b\u1ecb x\u00f3a n\u1ebfu b\u1ea1n x\u00f3a d\u1eef li\u1ec7u tr\u00ecnh duy\u1ec7t ho\u1eb7c chuy\u1ec3n sang tr\u00ecnh duy\u1ec7t kh\u00e1c.","no_favorite_posts_found":"Kh\u00f4ng t\u00ecm th\u1ea5y b\u00e0i vi\u1ebft y\u00eau th\u00edch","favorites_loading_error":"\u0110\u00e3 x\u1ea3y ra l\u1ed7i khi t\u1ea3i danh s\u00e1ch y\u00eau th\u00edch c\u1ee7a b\u1ea1n","remove_favorites":"X\u00f3a","remove_all_favorites":"X\u00f3a t\u1ea5t c\u1ea3 y\u00eau th\u00edch","confirm_remove_all_favorites":"B\u1ea1n c\u00f3 ch\u1eafc ch\u1eafn mu\u1ed1n x\u00f3a t\u1ea5t c\u1ea3 y\u00eau th\u00edch?","favorited":"\u0110\u00e3 th\u00edch","save_to_favorites":"Y\u00eau th\u00edch"}};
+//# sourceURL=asf-script-js-extra
+</script>
+<script id="asf-script-js" src="https://tiengdong.com/wp-content/plugins/a-simple-favorites/assets/js/main-script.js?ver=1796864040"></script>
+<script id="a-ads-custom-sticky-ads-js" src="https://tiengdong.com/wp-content/plugins/a-ads-custom/assets/frontend/js/sticky-ads.js?ver=1798250599"></script>
+<script id="ams-audio-player-preview-js-extra">
+var playsCountAjax = {"ajax_url":"https://tiengdong.com/wp-admin/admin-ajax.php","is_tracking_enabled":"1"};
+//# sourceURL=ams-audio-player-preview-js-extra
+</script>
+<script id="ams-audio-player-preview-js" src="https://tiengdong.com/wp-content/plugins/a-media-support/public/assets/js/audio-player-preview.js?ver=1798250604"></script>
+<script id="ams-audio-player-detail-js-extra">
+var playsCountAjax = {"ajax_url":"https://tiengdong.com/wp-admin/admin-ajax.php","is_tracking_enabled":"1"};
+//# sourceURL=ams-audio-player-detail-js-extra
+</script>
+<script id="ams-audio-player-detail-js" src="https://tiengdong.com/wp-content/plugins/a-media-support/public/assets/js/audio-player-detail.js?ver=1798250604"></script>
+<script id="ajax-load-more-js-extra">
+var ajax_load_more_params = {"ajaxurl":"https://tiengdong.com/wp-admin/admin-ajax.php","posts":"a:67:{s:4:\"page\";i:0;s:4:\"name\";s:21:\"tieng-cop-keu-hung-du\";s:5:\"error\";s:0:\"\";s:1:\"m\";s:0:\"\";s:1:\"p\";i:0;s:11:\"post_parent\";s:0:\"\";s:7:\"subpost\";s:0:\"\";s:10:\"subpost_id\";s:0:\"\";s:10:\"attachment\";s:0:\"\";s:13:\"attachment_id\";i:0;s:8:\"pagename\";s:0:\"\";s:7:\"page_id\";i:0;s:6:\"second\";s:0:\"\";s:6:\"minute\";s:0:\"\";s:4:\"hour\";s:0:\"\";s:3:\"day\";i:0;s:8:\"monthnum\";i:0;s:4:\"year\";i:0;s:1:\"w\";i:0;s:13:\"category_name\";s:0:\"\";s:3:\"tag\";s:0:\"\";s:3:\"cat\";s:0:\"\";s:6:\"tag_id\";s:0:\"\";s:6:\"author\";s:0:\"\";s:11:\"author_name\";s:0:\"\";s:4:\"feed\";s:0:\"\";s:2:\"tb\";s:0:\"\";s:5:\"paged\";i:0;s:8:\"meta_key\";s:0:\"\";s:10:\"meta_value\";s:0:\"\";s:7:\"preview\";s:0:\"\";s:1:\"s\";s:0:\"\";s:8:\"sentence\";s:0:\"\";s:5:\"title\";s:0:\"\";s:6:\"fields\";s:3:\"all\";s:10:\"menu_order\";s:0:\"\";s:5:\"embed\";s:0:\"\";s:12:\"category__in\";a:0:{}s:16:\"category__not_in\";a:0:{}s:13:\"category__and\";a:0:{}s:8:\"post__in\";a:0:{}s:12:\"post__not_in\";a:0:{}s:13:\"post_name__in\";a:0:{}s:7:\"tag__in\";a:0:{}s:11:\"tag__not_in\";a:0:{}s:8:\"tag__and\";a:0:{}s:12:\"tag_slug__in\";a:0:{}s:13:\"tag_slug__and\";a:0:{}s:15:\"post_parent__in\";a:0:{}s:19:\"post_parent__not_in\";a:0:{}s:10:\"author__in\";a:0:{}s:14:\"author__not_in\";a:0:{}s:14:\"search_columns\";a:0:{}s:9:\"tax_query\";a:1:{i:0;a:4:{s:8:\"taxonomy\";s:8:\"language\";s:5:\"field\";s:16:\"term_taxonomy_id\";s:5:\"terms\";a:1:{i:0;i:565;}s:8:\"operator\";s:2:\"IN\";}}s:19:\"ignore_sticky_posts\";b:0;s:16:\"suppress_filters\";b:0;s:13:\"cache_results\";b:1;s:22:\"update_post_term_cache\";b:1;s:22:\"update_menu_item_cache\";b:0;s:19:\"lazy_load_term_meta\";b:1;s:22:\"update_post_meta_cache\";b:1;s:9:\"post_type\";s:0:\"\";s:14:\"posts_per_page\";i:23;s:8:\"nopaging\";b:0;s:17:\"comments_per_page\";s:2:\"50\";s:13:\"no_found_rows\";b:0;s:5:\"order\";s:4:\"DESC\";}"};
+//# sourceURL=ajax-load-more-js-extra
+</script>
+<script id="ajax-load-more-js" src="https://tiengdong.com/wp-content/themes/a-tiengdong-theme/js/ajax-load-more.js?ver=1.0.0"></script>
+<script id="tippy-popper-js" src="https://tiengdong.com/wp-content/themes/a-tiengdong-theme/js/lib/tippy/popper.min.js?ver=1.0.0"></script>
+<script id="tippy-bundle-js" src="https://tiengdong.com/wp-content/themes/a-tiengdong-theme/js/lib/tippy/tippy-bundle.umd.js?ver=1.0.0"></script>
+<script id="adownload-js-js-extra">
+var spyr_params = {"ajaxurl":"https://tiengdong.com/wp-admin/admin-ajax.php"};
+//# sourceURL=adownload-js-js-extra
+</script>
+<script id="adownload-js-js" src="https://tiengdong.com/wp-content/themes/a-tiengdong-theme/js/adownload.js?ver=1.0.0"></script>
+<script id="all-custom-js" src="https://tiengdong.com/wp-content/themes/a-tiengdong-theme/js/all-custom.js?ver=1798250395"></script>
+<script id="page-single-custom-js" src="https://tiengdong.com/wp-content/themes/a-tiengdong-theme/js/page-single-custom.js?ver=1798250395"></script>
+<script id="tiengdong-brand-reminder-js" src="https://tiengdong.com/wp-content/themes/a-tiengdong-theme/includes/suggestions/tiengdong-brand-reminder.js?ver=1798250395"></script>
+<script id="language-specific-script-js-extra">
+var LanguageData = {"currentLanguage":"vi","siteURL":"https://tiengdong.com/"};
+//# sourceURL=language-specific-script-js-extra
+</script>
+<script id="language-specific-script-js" src="https://tiengdong.com/wp-content/themes/a-tiengdong-theme/js/suggestions/vietnamese.js?ver=1798250395"></script>
+<script id="celebration-js" src="https://tiengdong.com/wp-content/themes/a-tiengdong-theme/js/celebration.js?ver=1798250395"></script>
+<script id="bookmark-reminder-js" src="https://tiengdong.com/wp-content/themes/a-tiengdong-theme/js/bookmark-reminder.js?ver=1798250395"></script>
+<script id="a-tiengdong-theme-js" src="https://tiengdong.com/wp-content/themes/a-tiengdong-theme/js/mobile.js?ver=1.0.0"></script>
+<script id="aiwp-tracking-analytics-events-js-extra">
+var aiwpUAEventsData = {"options":{"event_tracking":1,"event_downloads":"zip|mp3*|mpe*g|pdf|docx*|pptx*|xlsx*|rar*","event_bouncerate":0,"aff_tracking":1,"event_affiliates":"/out/","hash_tracking":1,"root_domain":"tiengdong.com","event_timeout":100,"event_precision":0,"event_formsubmit":1,"ga_pagescrolldepth_tracking":1,"global_site_tag":true}};
+//# sourceURL=aiwp-tracking-analytics-events-js-extra
+</script>
+<script id="aiwp-tracking-analytics-events-js" src="https://tiengdong.com/wp-content/plugins/analytics-insights/front/js/tracking-analytics-events.min.js?ver=6.5.1"></script>
+<script id="aiwp-pagescrolldepth-tracking-js" src="https://tiengdong.com/wp-content/plugins/analytics-insights/front/js/tracking-scrolldepth.min.js?ver=6.5.1"></script>
+<script id="mediaelement-core-js-before">
+var mejsL10n = {"language":"vi","strings":{"mejs.download-file":"T\u1ea3i v\u1ec1 t\u1ec7p tin","mejs.install-flash":"B\u1ea1n \u0111ang s\u1eed d\u1ee5ng tr\u00ecnh duy\u1ec7t kh\u00f4ng h\u1ed7 tr\u1ee3 Flash player. Vui l\u00f2ng b\u1eadt ho\u1eb7c c\u00e0i \u0111\u1eb7t \n phi\u00ean b\u1ea3n m\u1edbi nh\u1ea5t t\u1ea1i https://get.adobe.com/flashplayer/","mejs.fullscreen":"To\u00e0n m\u00e0n h\u00ecnh","mejs.play":"Ch\u1ea1y","mejs.pause":"T\u1ea1m d\u1eebng","mejs.time-slider":"Th\u1eddi gian tr\u00ecnh chi\u1ebfu","mejs.time-help-text":"S\u1eed d\u1ee5ng c\u00e1c ph\u00edm m\u0169i t\u00ean Tr\u00e1i/Ph\u1ea3i \u0111\u1ec3 ti\u1ebfn m\u1ed9t gi\u00e2y, m\u0169i t\u00ean L\u00ean/Xu\u1ed1ng \u0111\u1ec3 ti\u1ebfn m\u01b0\u1eddi gi\u00e2y.","mejs.live-broadcast":"Tr\u1ef1c ti\u1ebfp","mejs.volume-help-text":"S\u1eed d\u1ee5ng c\u00e1c ph\u00edm m\u0169i t\u00ean L\u00ean/Xu\u1ed1ng \u0111\u1ec3 t\u0103ng ho\u1eb7c gi\u1ea3m \u00e2m l\u01b0\u1ee3ng.","mejs.unmute":"B\u1eadt ti\u1ebfng","mejs.mute":"T\u1eaft ti\u1ebfng","mejs.volume-slider":"\u00c2m l\u01b0\u1ee3ng Tr\u00ecnh chi\u1ebfu","mejs.video-player":"Tr\u00ecnh ch\u01a1i Video","mejs.audio-player":"Tr\u00ecnh ph\u00e1t \u00e2m thanh","mejs.captions-subtitles":"Ph\u1ee5 \u0111\u1ec1","mejs.captions-chapters":"C\u00e1c m\u1ee5c","mejs.none":"Kh\u00f4ng c\u00f3","mejs.afrikaans":"Ti\u1ebfng Nam Phi","mejs.albanian":"Ti\u1ebfng Albani","mejs.arabic":"Ti\u1ebfng \u1ea2 R\u1eadp","mejs.belarusian":"Ti\u1ebfng Belarus","mejs.bulgarian":"Ti\u1ebfng Bulgari","mejs.catalan":"Ti\u1ebfng Catalan","mejs.chinese":"Ti\u1ebfng Trung Qu\u1ed1c","mejs.chinese-simplified":"Ti\u1ebfng Trung Qu\u1ed1c (gi\u1ea3n th\u1ec3)","mejs.chinese-traditional":"Ti\u1ebfng Trung ( Ph\u1ed3n th\u1ec3 )","mejs.croatian":"Ti\u1ebfng Croatia","mejs.czech":"Ti\u1ebfng S\u00e9c","mejs.danish":"Ti\u1ebfng \u0110an M\u1ea1ch","mejs.dutch":"Ti\u1ebfng H\u00e0 Lan","mejs.english":"Ti\u1ebfng Anh","mejs.estonian":"Ti\u1ebfng Estonia","mejs.filipino":"Ti\u1ebfng Philippin","mejs.finnish":"Ti\u1ebfng Ph\u1ea7n Lan","mejs.french":"Ti\u1ebfng Ph\u00e1p","mejs.galician":"Ti\u1ebfng Galicia","mejs.german":"Ti\u1ebfng \u0110\u1ee9c","mejs.greek":"Ti\u1ebfng Hy L\u1ea1p","mejs.haitian-creole":"Ti\u1ebfng Haiti","mejs.hebrew":"Ti\u1ebfng Do Th\u00e1i","mejs.hindi":"Ti\u1ebfng Hindu","mejs.hungarian":"Ti\u1ebfng Hungary","mejs.icelandic":"Ti\u1ebfng Ailen","mejs.indonesian":"Ti\u1ebfng Indonesia","mejs.irish":"Ti\u1ebfng Ailen","mejs.italian":"Ti\u1ebfng \u00dd","mejs.japanese":"Ti\u1ebfng Nh\u1eadt","mejs.korean":"Ti\u1ebfng H\u00e0n Qu\u1ed1c","mejs.latvian":"Ti\u1ebfng Latvia","mejs.lithuanian":"Ti\u1ebfng Lithuani","mejs.macedonian":"Ti\u1ebfng Macedonia","mejs.malay":"Ti\u1ebfng Malaysia","mejs.maltese":"Ti\u1ebfng Maltese","mejs.norwegian":"Ti\u1ebfng Na Uy","mejs.persian":"Ti\u1ebfng Ba T\u01b0","mejs.polish":"Ti\u1ebfng Ba Lan","mejs.portuguese":"Ti\u1ebfng B\u1ed3 \u0110\u00e0o Nha","mejs.romanian":"Ti\u1ebfng Romani","mejs.russian":"Ti\u1ebfng Nga","mejs.serbian":"Ti\u1ebfng Serbia","mejs.slovak":"Ti\u1ebfng Slovakia","mejs.slovenian":"Ti\u1ebfng Slovenia","mejs.spanish":"Ti\u1ebfng T\u00e2y Ban Nha","mejs.swahili":"Ti\u1ebfng Swahili","mejs.swedish":"Ti\u1ebfng Th\u1ee5y \u0110i\u1ec3n","mejs.tagalog":"Ti\u1ebfng Tagalog","mejs.thai":"Ti\u1ebfng Th\u00e1i","mejs.turkish":"Ti\u1ebfng Th\u1ed5 Nh\u0129 K\u00ec","mejs.ukrainian":"Ti\u1ebfng Ukraina","mejs.vietnamese":"Ti\u1ebfng Vi\u1ec7t","mejs.welsh":"Ti\u1ebfng Welsh","mejs.yiddish":"Ti\u1ebfng Yiddish"}};
+//# sourceURL=mediaelement-core-js-before
+</script>
+<script id="mediaelement-core-js" src="https://tiengdong.com/wp-includes/js/mediaelement/mediaelement-and-player.min.js?ver=4.2.17"></script>
+<script id="mediaelement-migrate-js" src="https://tiengdong.com/wp-includes/js/mediaelement/mediaelement-migrate.min.js?ver=7.2"></script>
+<script id="mediaelement-js-extra">
+var _wpmejsSettings = {"pluginPath":"/wp-includes/js/mediaelement/","classPrefix":"mejs-","stretching":"responsive","audioShortcodeLibrary":"mediaelement","videoShortcodeLibrary":"mediaelement"};
+//# sourceURL=mediaelement-js-extra
+</script>
+<script id="wp-mediaelement-js" src="https://tiengdong.com/wp-includes/js/mediaelement/wp-mediaelement.min.js?ver=7.2"></script>
+
+<div class="adbottom-empty-box">ADS Bottom</div>
+
+</div> <!-- Div id wrapper-->
+</body>
+</html>
+
+<!-- Performance optimized by Redis Object Cache. Learn more: https://wprediscache.com -->
